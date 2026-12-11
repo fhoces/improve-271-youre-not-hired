@@ -1,0 +1,203 @@
+Row 271: checks against the paper (2026-12-10, rerun after the external disk came back)
+Every number below is read from a file in out/ (table1_acs.tsv, results_<run>.tsv); file names given per block.
+Match release: QWI R2026Q2 (May 2026). Diagnostic release: R2026Q4 (November 2026). The exposure file
+(naics_state_exposure.csv) is identical for both releases (checked with cmp).
+
+Table 1, ACS (out/R2026Q2/table1_acs.tsv)
+  Table 1 ACS original mean                  ours 0.3514   paper 0.3419   diff +0.0095
+  Table 1 ACS original variance              ours 0.045    paper 0.0447   diff +0.0003
+  Table 1 ACS industry-state mean            ours 0.3514   paper 0.3419   diff +0.0095
+  Table 1 ACS industry-state variance        ours 0.0145   paper 0.0148   diff -0.0003
+  Verdict: variances match; the mean is 0.0095 high (plan stop S3 tripped; ruling pending).
+
+R2026Q2, run states_through (out/R2026Q2/results_states_through.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.355        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.121        paper 1.04
+  Fig 3 top-quintile share                             ours 0.1524       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1563      paper -0.152
+  Fig 3 top quintile jobs change                       ours -175151      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.423        paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278711      paper 
+  regression cells                                     ours 37775        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1274      paper -0.124
+  MAIN exp(b)                                          ours 0.8803       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1422      paper -0.134
+  first four post minus pre four                       ours -0.0442      paper -0.042
+
+R2026Q2, run states_all (out/R2026Q2/results_states_all.tsv)
+  states kept                                          ours 51           paper 45.0
+  states dropped (FIPS:last quarter)                   ours nan          paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.354        paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0154       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.355        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.121        paper 1.04
+  Fig 3 top-quintile share                             ours 0.1524       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1563      paper -0.152
+  Fig 3 top quintile jobs change                       ours -175151      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.423        paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278711      paper 
+  regression cells                                     ours 37775        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1274      paper -0.124
+  MAIN exp(b)                                          ours 0.8803       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1422      paper -0.134
+  first four post minus pre four                       ours -0.0442      paper -0.042
+
+R2026Q2, run states_through_weights_emp22 (out/R2026Q2/results_states_through_weights_emp22.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.355        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.121        paper 1.04
+  Fig 3 top-quintile share                             ours 0.1524       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1563      paper -0.152
+  Fig 3 top quintile jobs change                       ours -175151      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.423        paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278711      paper 
+  regression cells                                     ours 37775        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1648      paper -0.124
+  MAIN exp(b)                                          ours 0.848        paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours False        paper 
+  2025q2 alone                                         ours -0.2147      paper -0.134
+  first four post minus pre four                       ours -0.0441      paper -0.042
+
+R2026Q2, run states_through_start_2000q1 (out/R2026Q2/results_states_through_start_2000q1.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.355        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.121        paper 1.04
+  Fig 3 top-quintile share                             ours 0.1524       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1563      paper -0.152
+  Fig 3 top quintile jobs change                       ours -175151      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.423        paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 3205673      paper 
+  regression cells                                     ours 38101        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1271      paper -0.124
+  MAIN exp(b)                                          ours 0.8806       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1412      paper -0.134
+  first four post minus pre four                       ours -0.0444      paper -0.042
+
+R2026Q4, run states_through (out/R2026Q4/results_states_through.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.354        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.12         paper 1.04
+  Fig 3 top-quintile share                             ours 0.1523       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1558      paper -0.152
+  Fig 3 top quintile jobs change                       ours -174549      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.4232       paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278480      paper 
+  regression cells                                     ours 37769        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1272      paper -0.124
+  MAIN exp(b)                                          ours 0.8805       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1429      paper -0.134
+  first four post minus pre four                       ours -0.0447      paper -0.042
+
+R2026Q4, run states_all (out/R2026Q4/results_states_all.tsv)
+  states kept                                          ours 51           paper 45.0
+  states dropped (FIPS:last quarter)                   ours nan          paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.354        paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0154       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.354        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.12         paper 1.04
+  Fig 3 top-quintile share                             ours 0.1523       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1558      paper -0.152
+  Fig 3 top quintile jobs change                       ours -174549      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.4232       paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278480      paper 
+  regression cells                                     ours 37769        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1272      paper -0.124
+  MAIN exp(b)                                          ours 0.8805       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1429      paper -0.134
+  first four post minus pre four                       ours -0.0447      paper -0.042
+
+R2026Q4, run states_through_weights_emp22 (out/R2026Q4/results_states_through_weights_emp22.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.354        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.12         paper 1.04
+  Fig 3 top-quintile share                             ours 0.1523       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1558      paper -0.152
+  Fig 3 top quintile jobs change                       ours -174549      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.4232       paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 2278480      paper 
+  regression cells                                     ours 37769        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1648      paper -0.124
+  MAIN exp(b)                                          ours 0.8481       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.2145      paper -0.134
+  first four post minus pre four                       ours -0.044       paper -0.042
+
+R2026Q4, run states_through_start_2000q1 (out/R2026Q4/results_states_through_start_2000q1.tsv)
+  states kept                                          ours 49           paper 45.0
+  states dropped (FIPS:last quarter)                   ours 2:2016q2 26:2021q4 paper 
+  Table 1 QWI NAICS6-state mean                        ours 0.3541       paper 0.3482
+  Table 1 QWI NAICS6-state variance                    ours 0.0155       paper 0.015
+  Fig 3 ages 22-24 Emp 2022q4 (million)                ours 7.354        paper 6.55
+  Fig 3 top quintile Emp 2022q4 (million)              ours 1.12         paper 1.04
+  Fig 3 top-quintile share                             ours 0.1523       paper 0.159
+  Fig 3 top quintile 2025q2/2022q4 - 1                 ours -0.1558      paper -0.152
+  Fig 3 top quintile jobs change                       ours -174549      paper -159000.0
+  Table 2 share of top-quintile Emp, sector 54         ours 0.4232       paper 0.4
+  Table 2 share of top-quintile Emp, sector 52         ours 0.2144       paper 0.203
+  Table 2 share of top-quintile Emp, sector 55         ours 0.0981       paper 0.094
+  Table 2 share of top-quintile Emp, sector 51         ours 0.0898       paper 0.088
+  Table 2 share of top-quintile Emp, sector 42         ours 0.0711       paper 0.073
+  regression cell-quarters                             ours 3205322      paper 
+  regression cells                                     ours 38093        paper 
+  MAIN last four minus four to 2022q4                  ours -0.1264      paper -0.124
+  MAIN exp(b)                                          ours 0.8813       paper 0.8834
+  MAIN within 4 percent in levels (0.848 to 0.919)     ours True         paper 
+  2025q2 alone                                         ours -0.1417      paper -0.134
+  first four post minus pre four                       ours -0.0447      paper -0.042
+
+Verdict, match release R2026Q2, rule C8 (states=through, 49 states): main output -0.1274 against -0.124;
+exp 0.8803 against 0.8834, ratio 0.9965, within the band 0.848 to 0.919: MATCH. The 51-state run gives the same
+-0.1274. Diagnostics: weights by 2022 employment -0.1648 (exp 0.8480, just outside the band on R2026Q2, just inside on R2026Q4); sample from
+2000q1 -0.1271. R2026Q4 gives -0.1272 (49 and 51 states).
+Plan stop S2 (45 states, 6.55 million): in R2026Q2 as in R2026Q4 only Alaska (data end 2016q2) and Michigan (2021q4)
+miss 2025q2, so the rule keeps 49 states and 7.355 million; no surviving release gives the author's 45. Ruling pending.
+Plan stop S3 (Table 1 ACS mean 0.3514 against 0.3419): ruling pending.

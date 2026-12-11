@@ -1,0 +1,6 @@
+employed persons 7,379,245; weight without an occupation value 0.0000%
+TABLE1 ACS original data: mean 0.3514 (paper 0.3419) variance 0.0450 (paper 0.0447)
+TABLE1 ACS industry-state: mean 0.3514 (paper 0.3419) variance 0.0145 (paper 0.0148)
+2017 codes in ACS not found among 2022 codes after the change list: []
+QWI NAICS codes: 1012 linked by token 991 by a 'Part of' code 20 not linked 1 00
+NAICS-state cells with exposure: 51561 from the state cell: 50931 national fallback: 630

@@ -1,0 +1,17 @@
+variant	ACS original mean	ACS original variance	note
+paper Table 1	0.3419	0.0447	target (TXT Table 1, PDF page 6)
+occ_level dv_rating_beta, O*NET mean, unweighted in Census code, minor-group fill, ESR 1,2 (USED)	0.3514	0.0450	frozen choice
+same, no fill for unrated codes	0.3501	0.0450	C3 alternative
+same, ESR 1,2,4,5	0.3514	0.0450	C4 alternative
+equal-weight task average of gpt4_exposure (full_labelset)	0.3500	0.0441	row 154 finding: occ_level weights core tasks twice
+gpt4_exposure_alt_rubric, equal weight	0.2851	0.0412	rejected
+gpt4_exposure_alt_rubric, core tasks twice	0.2879	0.0430	rejected
+dv_rating_alpha	0.1417	0.0248	rejected (another measure)
+human_rating_beta	0.3142	0.0357	rejected (human labels)
+O*NET .00 code, unweighted in Census code	0.3515	0.0469	C1 alternative
+O*NET mean, OEWS May 2021 weights in Census code	0.3532	0.0465	C2 alternative
+O*NET .00 code, OEWS weights	0.3547	0.0484	C1 and C2 alternative
+person sample: private wage and salary (COW 1,2)	0.3492	0.0471	sample diagnostic, not the paper's wording
+person sample: private for-profit (COW 1)	0.3444	0.0485	sample diagnostic; mean within 0.005 but variance moves away
+person sample: ages 16 to 64	0.3500	0.0452	sample diagnostic
+occ_level.csv history: one version in github.com/openai/GPTs-are-GPTs (added 2025-10-03 as occ_level_abc, renamed the same minute; checked 2026-12-10)

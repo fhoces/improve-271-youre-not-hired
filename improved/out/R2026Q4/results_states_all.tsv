@@ -1,0 +1,22 @@
+check	ours	paper
+states kept	51	45
+states dropped (FIPS:last quarter)		
+Table 1 QWI NAICS6-state mean	0.354	0.3482
+Table 1 QWI NAICS6-state variance	0.0154	0.015
+Fig 3 ages 22-24 Emp 2022q4 (million)	7.354	6.55
+Fig 3 top quintile Emp 2022q4 (million)	1.12	1.04
+Fig 3 top-quintile share	0.1523	0.159
+Fig 3 top quintile 2025q2/2022q4 - 1	-0.1558	-0.152
+Fig 3 top quintile jobs change	-174549	-159000
+Table 2 share of top-quintile Emp, sector 54	0.4232	0.4
+Table 2 share of top-quintile Emp, sector 52	0.2144	0.203
+Table 2 share of top-quintile Emp, sector 55	0.0981	0.094
+Table 2 share of top-quintile Emp, sector 51	0.0898	0.088
+Table 2 share of top-quintile Emp, sector 42	0.0711	0.073
+regression cell-quarters	2278480	
+regression cells	37769	
+MAIN last four minus four to 2022q4	-0.1272	-0.124
+MAIN exp(b)	0.8805	0.8834
+MAIN within 4 percent in levels (0.848 to 0.919)	True	
+2025q2 alone	-0.1429	-0.134
+first four post minus pre four	-0.0447	-0.042

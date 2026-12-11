@@ -1,0 +1,12 @@
+states 49 dropped [2, 26] their last quarter ['2016q2', '2021q4']
+cells with 2022 all-ages Emp: 43047 without exposure: 0 (their 2022 Emp share 0.0000%)
+quintile lower bounds: 0.0100 0.2267 0.3153 0.3751 0.4664
+TABLE1 QWI NAICS6-state (2015-2019 all-ages Emp weights): mean 0.3541 (paper 0.3482) variance 0.0155 (paper 0.0150)
+FIG3 ages 22-24 Emp 2022q4: 7.354 million (paper 6.55), top quintile 1.120 million (paper 1.04), share 15.2% (paper 15.9%)
+FIG3 top-quintile ages 22-24 Emp, 2025q2 against 2022q4: -15.6% (paper -15.2%), jobs -174,549 (paper -159,000)
+FIG3 all quintiles, 2025q2/2022q4 - 1: Q1 +6.8% Q2 +5.6% Q3 +1.6% Q4 -0.6% Q5 -15.6%
+TABLE2 share of top-quintile ages 22-24 Emp, 2022q4: 54 42.3% (paper 40.0%), 52 21.4% (paper 20.3%), 55 9.8% (paper 9.4%), 51 9.0% (paper 8.8%), 42 7.1% (paper 7.3%)
+regression sample: 2,278,480 cell-quarters, 37,769 cells, quarters 2007q4 to 2025q2
+alternating projections iterations: 5 5
+MAIN last four quarters minus four to 2022q4: -0.1648 (paper -0.124); exp(b) 0.8481 (paper exp(-0.124) = 0.8834)
+DIAG 2025q2 alone: -0.2145 (paper -0.134); first four post quarters minus pre four: -0.0440 (paper -0.042)
