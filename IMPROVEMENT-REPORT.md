@@ -5,8 +5,8 @@
 | Study | You're (Not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators |
 | Author | Lee C. Tucker, 2026 |
 | Version used | Center for Economic Studies Working Paper 26-27, April 2026 |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 7 of 7: re-run from public raw data and matched; marks "our code", "a later QWI release than the author's", "49 states instead of 45", "Table 1 exposure mean about 0.01 high" |
+| Census score before | 2 of 6: method described in detail, no code or data published |
+| Census score after | 6 of 6: re-run from public raw data and matched; marks "our code", "a later QWI release than the author's", "49 states instead of 45", "Table 1 exposure mean about 0.01 high" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 11.70 dollars at list prices (search, plan, code and checks) |
@@ -15,7 +15,7 @@
 The paper asks whether hiring of young workers fell in the industries most exposed to AI after ChatGPT. Its preferred
 estimate (Figure 6) is that log employment of workers aged 22 to 24 in the most exposed industry-state cells fell
 0.124 against the four quarters to 2022q4. The author published no code; the inputs are public. This repository builds
-the whole chain from the raw files and gets -0.127 (exp 0.880 against 0.883): a match. The study moves from 3 to 7.
+the whole chain from the raw files and gets -0.127 (exp 0.880 against 0.883): a match. The study moves from 2 to 6.
 
 ## 2. What the author published
 The paper only; the inputs are public. See `original/README.md`.
