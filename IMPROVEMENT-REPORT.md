@@ -65,3 +65,7 @@ Python 3; the run order is in `improved/README.md`.
 `original/README.md`: what the author published. `improved/code/`: the scripts. `improved/out/`: our outputs for the
 releases R2026Q2 and R2026Q4, the checks and the choices. `improved/test/`: the exposure variants tried on the Table 1
 mean. `improved/inputs/SOURCES.tsv`: every input with its address and hash.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
