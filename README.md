@@ -4,6 +4,8 @@ Center for Economic Studies Working Paper 26-27, U.S. Census Bureau, April 2026.
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 2 of 6. With this improvement: 5 of 6. The level with this improvement went from 6 to 5: the exposure scores come finished from another study and enter only as an input, which counts as processed data, and level 6 needs raw data. See the note of that date at the end of the report.
+
 This repository holds the code of one improvement made by the census of quantitative analyses of AI and the US economy.
 It was carried out on 10 December 2026. It holds code and our outputs, and no input data.
 
